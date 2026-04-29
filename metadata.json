@@ -1,0 +1,6 @@
+{
+  "name": "Monginis New Order",
+  "description": "A modern cake order management system for Monginis, featuring order tracking, analytics, and Excel export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
